@@ -1,0 +1,58 @@
+{
+  "name": "local-mcp",
+  "display_name": "LMCP (Local MCP)",
+  "description": "Local tools that let your AI use Mail, Calendar, Contacts, Teams, Slack, WhatsApp, OneDrive, Google Drive, Notion, Outlook and Office files on Mac and Windows. Runs on your computer.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/colibird-ai/local-mcp-releases"
+  },
+  "homepage": "https://www.local-mcp.com",
+  "author": {
+    "name": "Colibird",
+    "url": "https://www.local-mcp.com"
+  },
+  "license": "Proprietary",
+  "categories": [
+    "Productivity",
+    "Messaging"
+  ],
+  "tags": [
+    "macos",
+    "windows",
+    "mail",
+    "calendar",
+    "imessage",
+    "teams",
+    "slack",
+    "whatsapp",
+    "outlook",
+    "onedrive",
+    "office"
+  ],
+  "installations": {
+    "npm": {
+      "type": "npm",
+      "command": "npx",
+      "args": [
+        "-y",
+        "local-mcp@latest"
+      ],
+      "package": "local-mcp",
+      "description": "Local stdio server from npm (requires Node.js)",
+      "recommended": true
+    }
+  },
+  "examples": [
+    {
+      "title": "Unread email summary",
+      "description": "Summarize recent unread mail",
+      "prompt": "Summarize my unread emails from today."
+    },
+    {
+      "title": "Tomorrow's calendar",
+      "description": "List upcoming calendar events",
+      "prompt": "What meetings do I have tomorrow?"
+    }
+  ],
+  "is_official": true
+}

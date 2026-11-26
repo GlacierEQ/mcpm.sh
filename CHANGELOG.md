@@ -1,3 +1,114 @@
+# [2.16.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.15.0...v2.16.0) (2026-11-25)
+
+
+### Bug Fixes
+
+* **ci:** run test and lint jobs on Python 3.11 ([#579](https://github.com/pathintegral-institute/mcpm.sh/issues/579)) ([159b6e9](https://github.com/pathintegral-institute/mcpm.sh/commit/159b6e9e2572c0f5fd75aa715aaf584862955ded))
+
+
+### Features
+
+* **profile:** expose profile description as MCP server instructions ([#559](https://github.com/pathintegral-institute/mcpm.sh/issues/559)) ([7923883](https://github.com/pathintegral-institute/mcpm.sh/commit/792388353c2dc10b65e7ce8cd8834f7aaa291070))
+* **registry:** add local-mcp server ([#410](https://github.com/pathintegral-institute/mcpm.sh/issues/410)) ([76fb788](https://github.com/pathintegral-institute/mcpm.sh/commit/76fb788b884297a7f4678e7ccf082d4b45cfb9f9))
+* **registry:** add Markovo MCP server ([#406](https://github.com/pathintegral-institute/mcpm.sh/issues/406)) ([936cd00](https://github.com/pathintegral-institute/mcpm.sh/commit/936cd0046a9fac692c7c7fa3e2642c11ef070ab8))
+
+# [2.15.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.14.0...v2.15.0) (2026-05-22)
+
+
+### Features
+
+* add OpenCode client manager + per-server enabled/disabled flag ([#313](https://github.com/pathintegral-institute/mcpm.sh/issues/313)) ([b7c4815](https://github.com/pathintegral-institute/mcpm.sh/commit/b7c481541be672abbf193082851898d8aad74449))
+
+# [2.14.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.13.0...v2.14.0) (2026-03-27)
+
+
+### Features
+
+* add `mcpm update` command for server update management ([#315](https://github.com/pathintegral-institute/mcpm.sh/issues/315)) ([efc2916](https://github.com/pathintegral-institute/mcpm.sh/commit/efc291619c6de7f49ba2c7eb1f313fd45063c2d4))
+
+# [2.13.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.12.1...v2.13.0) (2026-01-15)
+
+
+### Bug Fixes
+
+* Update VSCode manager to use mcp.json with correct structure ([#300](https://github.com/pathintegral-institute/mcpm.sh/issues/300)) ([a1adc20](https://github.com/pathintegral-institute/mcpm.sh/commit/a1adc20a4c5c8a938670a12809084db0a6bfbed5)), closes [#295](https://github.com/pathintegral-institute/mcpm.sh/issues/295)
+
+
+### Features
+
+* Add MCP manifest for jotform-mcp-server ([#297](https://github.com/pathintegral-institute/mcpm.sh/issues/297)) ([99564ab](https://github.com/pathintegral-institute/mcpm.sh/commit/99564ab6a68cb483511788d34153fb4a28646f8c))
+* Add MCP manifest for ProfessionalWiki-MediaWiki-MCP-Server ([#293](https://github.com/pathintegral-institute/mcpm.sh/issues/293)) ([eabf191](https://github.com/pathintegral-institute/mcpm.sh/commit/eabf191eb917840e68c8b8c8e35834a0660ad11b)), closes [#299](https://github.com/pathintegral-institute/mcpm.sh/issues/299)
+
+## [2.12.1](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.12.0...v2.12.1) (2026-01-15)
+
+
+### Bug Fixes
+
+* correct Windows CLI detection for npm-installed tools ([#294](https://github.com/pathintegral-institute/mcpm.sh/issues/294)) ([e2a41cb](https://github.com/pathintegral-institute/mcpm.sh/commit/e2a41cbbeb7570eb8214907790f15bed3a010443))
+
+# [2.12.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.11.0...v2.12.0) (2025-12-23)
+
+
+### Features
+
+* add AI agent docs integration to install script ([#288](https://github.com/pathintegral-institute/mcpm.sh/issues/288)) ([a4e93ed](https://github.com/pathintegral-institute/mcpm.sh/commit/a4e93ed5eb0b8a1b3303b339ce4644cd09a31513))
+
+# [2.11.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.10.0...v2.11.0) (2025-12-10)
+
+
+### Features
+
+* Enhanced Non-Interactive Mode for Automation ([#283](https://github.com/pathintegral-institute/mcpm.sh/issues/283)) ([a4a7d45](https://github.com/pathintegral-institute/mcpm.sh/commit/a4a7d45d28aff72b484850761734a8e080aecce4))
+
+# [2.10.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.9.0...v2.10.0) (2025-12-05)
+
+
+### Features
+
+* add manifest for makeplane-plane-mcp-server ([#286](https://github.com/pathintegral-institute/mcpm.sh/issues/286)) ([493356e](https://github.com/pathintegral-institute/mcpm.sh/commit/493356e4c1b23952e32c52b46573a2c333762368))
+* add manifest for nitansde-nitan-mcp ([#279](https://github.com/pathintegral-institute/mcpm.sh/issues/279)) ([08b9743](https://github.com/pathintegral-institute/mcpm.sh/commit/08b97439d2ef7ad830ee14e23195d709568aa1e7))
+
+# [2.9.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.8.2...v2.9.0) (2025-10-09)
+
+
+### Features
+
+* add Qwen CLI client manager support ([#268](https://github.com/pathintegral-institute/mcpm.sh/issues/268)) ([a0e777c](https://github.com/pathintegral-institute/mcpm.sh/commit/a0e777c95267e35bbc27870182f9b4c44b335696))
+
+## [2.8.2](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.8.1...v2.8.2) (2025-09-18)
+
+
+### Bug Fixes
+
+* remove auto v1 migration prompt ([#265](https://github.com/pathintegral-institute/mcpm.sh/issues/265)) ([8630fc8](https://github.com/pathintegral-institute/mcpm.sh/commit/8630fc88b74c9ce5b1a4ae24d2e8d0d355198787))
+
+## [2.8.1](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.8.0...v2.8.1) (2025-09-13)
+
+
+### Bug Fixes
+
+* **ci:** only trigger release for mcpm update ([#262](https://github.com/pathintegral-institute/mcpm.sh/issues/262)) ([c1f02a3](https://github.com/pathintegral-institute/mcpm.sh/commit/c1f02a38c44b8993911d8f84d3b4b71c73ee6045))
+* set working directory if current is invalid ([#261](https://github.com/pathintegral-institute/mcpm.sh/issues/261)) ([d54acd3](https://github.com/pathintegral-institute/mcpm.sh/commit/d54acd3b4a1290ce9e795e73dab2913d11ac20d7))
+
+# [2.8.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.7.1...v2.8.0) (2025-09-11)
+
+
+### Bug Fixes
+
+* separate console streams for proper stdout/stderr routing ([#255](https://github.com/pathintegral-institute/mcpm.sh/issues/255)) ([38b04ff](https://github.com/pathintegral-institute/mcpm.sh/commit/38b04ffa3d353537e8ad750a2a40ba9b4bf0fe61))
+
+
+### Features
+
+* add manifest for hustcc-mcp-mermaid ([#240](https://github.com/pathintegral-institute/mcpm.sh/issues/240)) ([793e160](https://github.com/pathintegral-institute/mcpm.sh/commit/793e1608dbf3409877d11d32766daa280fda96d0))
+
+## [2.7.1](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.7.0...v2.7.1) (2025-09-04)
+
+
+### Bug Fixes
+
+* no banner when run profile in stdio mode ([#251](https://github.com/pathintegral-institute/mcpm.sh/issues/251)) ([7e243fc](https://github.com/pathintegral-institute/mcpm.sh/commit/7e243fca403c13508ed61079c30f3a8404950534))
+
 # [2.7.0](https://github.com/pathintegral-institute/mcpm.sh/compare/v2.6.1...v2.7.0) (2025-08-15)
 
 

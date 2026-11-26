@@ -71,6 +71,7 @@ MCPM v2.0 provides a simplified approach to managing MCP servers with a global c
 - 🔍 **Server Discovery**: Browse and install from the MCP Registry
 - 🚀 **Direct Execution**: Run servers over stdio or HTTP for testing
 - 🌐 **Public Sharing**: Share servers through secure tunnels
+- 🔄 **Server Updates**: Check for and apply updates to git-based, NPX, and binary servers
 - 🎛️ **Client Integration**: Manage configurations for Claude Desktop, Cursor, Windsurf, and more
 - 🤖 **AI Agent Friendly**: Non-interactive CLI with comprehensive automation support and [llm.txt](llm.txt) guide
 - 💻 **Beautiful CLI**: Rich formatting and interactive interfaces
@@ -91,6 +92,7 @@ MCPM will support managing MCP servers for the following clients:
 - 🦢 Goose
 - 🔥 5ire
 - 🦘 Roo Code
+- 💻 OpenCode
 - ✨ More clients coming soon...
 
 ## 🔥 Command Line Interface (CLI)
@@ -160,6 +162,21 @@ mcpm client edit CLIENT_NAME -e # Open client config in external editor
 mcpm client import CLIENT_NAME  # Import server configurations from a client
 ```
 
+### 🔄 Server Updates
+
+Check for and apply updates to installed MCP servers:
+
+```bash
+mcpm update                   # Update all servers
+mcpm update SERVER_NAME       # Update a specific server
+mcpm update --check           # Dry run — check for updates without applying
+mcpm update --rebase          # Use git rebase instead of fast-forward
+mcpm update --init            # Scan servers and populate source metadata
+mcpm update --init --force    # Re-detect all source metadata
+```
+
+MCPM tracks where each server came from (git repo, npm package, HTTP remote) and can pull the latest changes automatically. Git-based servers are updated via `git pull --ff-only` by default, with `--rebase` as an opt-in alternative. NPX/UVX servers auto-update at runtime and are shown for informational purposes.
+
 ### 🛠️ System & Configuration
 
 ```bash
@@ -200,6 +217,74 @@ The llm.txt file is automatically generated from the CLI structure and kept up-t
 
 ### ⚡ Example Usage
 
+#### Use case 1: expose a local stdio server over HTTP
+
+1) Add the server to MCPM
+```bash
+mcpm new [MY_SERVER_NAME] --type stdio --command "[COMMAND]" --args "[ARG_1] [ARG_2] ..."
+```
+(Add `--force` arg to bypass the confirmation interaction)
+Verify it appears in your installed servers:
+```bash
+mcpm ls
+```
+You should see `[MY_SERVER_NAME]` in the list.
+
+2) Serve it over HTTP
+```bash
+mcpm run [MY_SERVER_NAME] --http
+```
+MCPM prints the server URL, for example:
+```
+URL: http://127.0.0.1:6276/mcp/
+```
+
+3) Expose it on your network (optional)
+```bash
+mcpm run [MY_SERVER_NAME] --http --host 0.0.0.0
+```
+Tip: add `--port <PORT>` to choose a different port.
+
+
+#### Use case 2: combine multiple servers and serve them as one profile
+
+1) Add the servers to MCPM
+```bash
+# Stdio server
+mcpm new [SERVER_A] --type stdio --command "[COMMAND]" --args "[ARG_1] [ARG_2] ..." --force
+
+# Remote HTTP/SSE server
+mcpm new [SERVER_B] --type remote --url "http://SERVER_ADDR/mcp/" --force
+```
+
+2) Create a profile and add the servers
+Interactive:
+```bash
+mcpm profile create [PROFILE_NAME]
+mcpm profile edit [PROFILE_NAME]
+```
+MCPM would list out all installed servers, you can use arrows to navigate, space to select/deselect, type to search, and Enter to confirm.
+
+Verify:
+```bash
+mcpm profile ls
+```
+You should see your profile with the selected servers.
+
+3) Run the profile
+```bash
+# Stdio
+mcpm profile run [PROFILE_NAME]
+
+# HTTP
+mcpm profile run [PROFILE_NAME] --http
+
+# Optional: host and port
+mcpm profile run [PROFILE_NAME] --http --host 0.0.0.0 --port 8080
+```
+
+
+#### Other common usage
 ```bash
 # Server management
 mcpm new myserver --type stdio --command "python -m server" --force
@@ -227,6 +312,8 @@ mcpm client edit cursor --add-profile web-dev --force
 - [x] Additional client support (gemini-cli, codex, etc.)
 
 ### 🔮 Future Enhancements
+- [x] Server update management (`mcpm update`)
+- [ ] GitHub release binary updates (download + replace)
 - [ ] Advanced Server access monitoring and analytics
 - [ ] Execution in docker
 - [ ] Expose MCPM functionality as an MCP server (search, install, profile management etc.)
